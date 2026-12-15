@@ -1,0 +1,86 @@
+<html lang="en">
+<link rel="stylesheet" href="style.css">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up</title>
+</head>
+
+<body>
+  <header>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="reviews.html">Reviews</a></li>
+        <li><a href="people.html">People</a></li>
+        <li><a href="sign-up.html">Sign Up</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Create Your Account</h1>
+
+    <form action="#" method="post">
+
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" placeholder="Enter your full name">
+      <br>
+
+      <label for="username">Username</label>
+      <input type="text" id="username" name="username" placeholder="Choose a username">
+      <br>
+      <label for="description">About Yourself</label>
+      <textarea id="description" name="description" placeholder="Tell us about yourself"></textarea>
+      <br>
+      <label for="city">City</label>
+      <select id="city" name="city">
+        <option value="">Select a city</option>
+        <option value="amsterdam">Amsterdam</option>
+        <option value="utrecht">Utrecht</option>
+        <option value="rotterdam">Rotterdam</option>
+        <option value="eindhoven">Eindhoven</option>
+      </select>
+      <br>
+      <fieldset>
+        <legend>Looking For</legend>
+
+        <input type="radio" id="friendship" name="goal" value="friendship">
+        <label for="friendship">Friendship</label>
+
+        <input type="radio" id="dating" name="goal" value="dating">
+        <label for="dating">Dating</label>
+
+        <input type="radio" id="relationship" name="goal" value="relationship">
+        <label for="relationship">Serious Relationship</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Interests</legend>
+
+        <input type="checkbox" id="sports" name="interests" value="sports">
+        <label for="sports">Sports</label>
+
+        <input type="checkbox" id="music" name="interests" value="music">
+        <label for="music">Music</label>
+
+        <input type="checkbox" id="travel" name="interests" value="travel">
+        <label for="travel">Travel</label>
+      </fieldset>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="name@example.com">
+
+      <label for="password">Password</label>
+      <input type="password" id="password" name="password" placeholder="Create a password">
+
+      <button type="submit">Sign Up</button>
+
+    </form>
+  </main>
+  <footer>
+    <p>&copy; 2026 LoveMatch</p>
+  </footer>
+</body>
+
+</html>
